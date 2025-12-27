@@ -1,0 +1,71 @@
+.latest-match-container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: black;
+  border-radius: 15px;
+  padding: 10px;
+}
+.latest-match-paragraph {
+  color: white;
+  font-family: 'Bree Serif';
+  font-weight: 100;
+  font-size: 120%;
+  margin: 0px;
+  margin-bottom: 1vh;
+}
+.match-paragraph {
+  font-size: 200%;
+}
+.card {
+  text-align: end;
+}
+.latest-image {
+  height: 50%;
+}
+.hr-line {
+  display: none;
+}
+.latest-match-card {
+  height: 100%;
+  width: 60%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+@media screen and (max-width: 767px) {
+  .hr-line {
+    width: 100%;
+    display: block;
+    border-style: solid;
+    border-width: 2px;
+    border-color: rgb(199, 189, 189);
+    margin-bottom: 3vh;
+  }
+  .latest-match-container {
+    flex-direction: column;
+  }
+  .card {
+    text-align: start;
+    width: 100%;
+  }
+  .latest-match-card {
+    width: 100%;
+  }
+  .latest-image {
+    height: 35%;
+  }
+  .latest-match-paragraph {
+    font-size: 100%;
+  }
+  .match-paragraph {
+    font-size: 150%;
+  }
+}
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+  .latest-match-card {
+    width: 65%;
+  }
+}

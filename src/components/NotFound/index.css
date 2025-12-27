@@ -1,0 +1,22 @@
+.notfound-card {
+  height: 100vh;
+  width: 100vw;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.notfound-heading {
+  color: white;
+  font-family: 'Bree Serif';
+  font-weight: bolder;
+  font-size: 250%;
+  margin: 0px;
+  text-align: center;
+}
+@media screen and (max-width: 767px) {
+  .notfound-card {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png');
+  }
+}

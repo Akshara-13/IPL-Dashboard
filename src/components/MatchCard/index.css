@@ -1,0 +1,42 @@
+.recent-match-list {
+  height: auto;
+  width: 25vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: black;
+  list-style-type: none;
+  color: white;
+  margin: 5px;
+  padding: 3%;
+  border-radius: 10px;
+}
+.recent-img {
+  height: 15vh;
+}
+.recent-paragraph {
+  color: white;
+  font-family: 'Bree Serif';
+  font-weight: 100;
+  font-size: 100%;
+  margin: 1vh;
+  text-align: center;
+}
+@media screen and (max-width: 767px) {
+  .recent-match-list {
+    width: 41vw;
+  }
+  .recent-img {
+    height: 5vh;
+  }
+}
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .recent-img {
+    height: 8vh;
+  }
+}
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+  .recent-img {
+    height: 8vh;
+  }
+}
